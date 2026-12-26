@@ -98,6 +98,12 @@ python -m streamlit run dashboard/app.py
 ---
 
 ## Visuals
-![Top Selling Items](outputs/charts/01_top_selling_items.png)
-![Support vs Confidence](outputs/charts/05_support_confidence_lift.png)
-![Association Network Graph](outputs/charts/06_association_network_graph.png)
+### Dashboard Screenshots
+<img width="1600" height="879" alt="01_dashboard_overview" src="https://github.com/user-attachments/assets/b4c2eed9-4887-41ce-bc25-78a037411095" />
+
+<img width="1600" height="877" alt="02_filtered_rules" src="https://github.com/user-attachments/assets/1ce0a472-5be5-4535-b976-9439b075d45d" />
+
+<img width="1600" height="878" alt="03_eda_charts" src="https://github.com/user-attachments/assets/725754a9-4018-4cad-b64c-3ed95e23c6f1" />
+
+
+
